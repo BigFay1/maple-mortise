@@ -1,0 +1,15 @@
+{
+  "name": "maple-mortise",
+  "version": "1.0.0",
+  "description": "Product collection, craft story and enquiry flow for made-to-order furniture.",
+  "private": false,
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "engines": {
+    "python": ">=3.9"
+  }
+}
